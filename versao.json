@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versao": "1.1.3",
-  "novidades": "Correção do login com Google\nAtualizações mais rápidas de enxergar",
-  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.3/Acorda-no-Ponto-v1.1.3.apk",
-  "sha256": "d18f8f5a2c06cf58870a995c4fe75c55604f48fc9178ad1d2f47330cf0c25f5c"
+  "versao": "1.1.4",
+  "versionCode": 22,
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.4/Acorda-no-Ponto-v1.1.4.apk",
+  "sha256": "08bc4ce8fdec18310e4aaeccce194b34e7e26a5891998a6695d3c75c4c13f650",
+  "novidades": "Correção do login com Google\nCódigo de diagnóstico em caso de erro"
 }
