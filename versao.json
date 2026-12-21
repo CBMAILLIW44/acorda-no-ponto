@@ -1,7 +1,7 @@
 {
-  "novidades": "Numeração profissional: agora é a versão 1.1\nMesmo aplicativo completo, com o Soneca\nAviso de atualização ao abrir o aplicativo",
-  "sha256": "9d40109919e98f9eeff6b586baaf3b5360d30665e89c5d0e86a36e91544086c3",
-  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1/Acorda-no-Ponto-v1.1.apk",
-  "versao": "1.1",
-  "versionCode": 19
+  "novidades": "Correção do login com Google\nAbre a tela completa para escolher a conta",
+  "sha256": "bcab3e3e26f314fc56d623f4178dd1b8f5ceae6b898407d6aae3df3565788018",
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.2/Acorda-no-Ponto-v1.1.2.apk",
+  "versao": "1.1.2",
+  "versionCode": 20
 }
