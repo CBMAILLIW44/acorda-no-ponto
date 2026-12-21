@@ -1,7 +1,7 @@
 {
-  "novidades": "Login com Google com tela reserva de contas\nCorreção das falhas contínuas ao voltar ao app\nAjustes mais leve ao retomar",
-  "sha256": "fffadd6d5cf3aee501112b9e9674dc987511625be4e3be70b69404043286df60",
-  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.6/Acorda-no-Ponto-v1.1.6.apk",
-  "versao": "1.1.6",
-  "versionCode": 24
+  "novidades": "Compartilhe o app com quem dorme no ônibus\nTela Indique para quem dorme no ônibus, com o Soneca\nMensagem pronta com link direto para a página de download",
+  "sha256": "33fb245e43776f0d204590da3b8523a59b560a880330dd8e2e9a54c1ef436b80",
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.7/Acorda-no-Ponto-v1.1.7.apk",
+  "versao": "1.1.7",
+  "versionCode": 25
 }
