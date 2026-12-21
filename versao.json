@@ -1,7 +1,7 @@
 {
-  "novidades": "Correção do botão Sair da conta\nNome e nascimento só leitura\nErro de login com código completo para copiar",
-  "sha256": "2e789eabb4c70033c19fc02ab489e3c642d98b06630b0f916c0d25f04f369e72",
-  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.5/Acorda-no-Ponto-v1.1.5.apk",
-  "versao": "1.1.5",
-  "versionCode": 23
+  "novidades": "Login com Google com tela reserva de contas\nCorreção das falhas contínuas ao voltar ao app\nAjustes mais leve ao retomar",
+  "sha256": "fffadd6d5cf3aee501112b9e9674dc987511625be4e3be70b69404043286df60",
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1.6/Acorda-no-Ponto-v1.1.6.apk",
+  "versao": "1.1.6",
+  "versionCode": 24
 }
