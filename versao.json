@@ -1,7 +1,7 @@
 {
-  "novidades": "Correção do aviso de atualização\nProcura atualização ao abrir e ao voltar para o aplicativo\nBotão Verificar atualização em Ajustes",
-  "sha256": "1e15d795aa8d47b0bf3c9a86df5e4124941fe8bda46217861153d4ebfa0fd469",
-  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.8.5/Acorda-no-Ponto-v1.8.5.apk",
-  "versao": "1.8.5",
-  "versionCode": 18
+  "novidades": "Numeração profissional: agora é a versão 1.1\nMesmo aplicativo completo, com o Soneca\nAviso de atualização ao abrir o aplicativo",
+  "sha256": "9d40109919e98f9eeff6b586baaf3b5360d30665e89c5d0e86a36e91544086c3",
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.1/Acorda-no-Ponto-v1.1.apk",
+  "versao": "1.1",
+  "versionCode": 19
 }
