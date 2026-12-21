@@ -1,7 +1,7 @@
 {
-  "novidades": "Teste do aviso de atualização\nO aplicativo procura atualização toda vez que abre\nBotão Verificar atualização em Ajustes",
-  "sha256": "5f7bff46bae0fcfa74568599e2e4f53ad6186113dc35b8553e810d3a41049deb",
-  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.8.4/Acorda-no-Ponto-v1.8.4.apk",
-  "versao": "1.8.4",
-  "versionCode": 17
+  "novidades": "Correção do aviso de atualização\nProcura atualização ao abrir e ao voltar para o aplicativo\nBotão Verificar atualização em Ajustes",
+  "sha256": "1e15d795aa8d47b0bf3c9a86df5e4124941fe8bda46217861153d4ebfa0fd469",
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.8.5/Acorda-no-Ponto-v1.8.5.apk",
+  "versao": "1.8.5",
+  "versionCode": 18
 }
