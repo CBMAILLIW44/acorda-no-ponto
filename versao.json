@@ -1,1 +1,7 @@
-{"novidades":"Versão atual do Acorda no Ponto.\nPode dormir que o Soneca te acorda.","sha256":"bb2de28a44e51904a158c9d415d87fbd28d2b632b15d888c7acbde97e9435c1c","urlApk":"https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.8.1/Acorda-no-Ponto-v1.8.1.apk","versao":"1.8.1","versionCode":14}
+{
+  "versionCode": 15,
+  "versao": "1.8.2",
+  "novidades": "Tutorial de boas-vindas na primeira vez\nConta opcional com e-mail ou Google\nAviso de atualização dentro do aplicativo\nÍcones corrigidos e Soneca de cara nova",
+  "urlApk": "https://github.com/CBMAILLIW44/acorda-no-ponto/releases/download/v1.8.2/Acorda-no-Ponto-v1.8.2.apk",
+  "sha256": "6253e7c124e1ead465d0d6b2e77356661fc3594247e803b0b5aed11a35eff7f5"
+}
